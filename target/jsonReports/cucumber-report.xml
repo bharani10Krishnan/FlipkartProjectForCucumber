@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="56.127" tests="2" skipped="0" failures="0" errors="0">
+<testcase classname="Cart Page in Flipkart" name="Search and add product to Cart - Example #1.1" time="24.154">
+<system-out><![CDATA[
+Given User launches the Flipkart website in respective "chrome" environment.passed
+When User searches for the "redmi 13 5g" in the Search bar..................passed
+Then User select the "REDMI 13 5G (Black Diamond, 128 GB)" from the search results..passed
+And User switches the tab for the product detail page.......................passed
+And User click on Add to Bag................................................passed
+Then User verifies that "REDMI 13 5G (Black Diamond, 128 GB)" displayed in the cart..passed
+]]></system-out>
+</testcase>
+<testcase classname="Cart Page in Flipkart" name="Search and add product to Cart - Example #1.2" time="31.702">
+<system-out><![CDATA[
+Given User launches the Flipkart website in respective "chrome" environment.passed
+When User searches for the "Samsung galaxy F05" in the Search bar...........passed
+Then User select the "SAMSUNG Galaxy F05 (Twilight Blue, 64 GB)" from the search results..passed
+And User switches the tab for the product detail page.......................passed
+And User click on Add to Bag................................................passed
+Then User verifies that "SAMSUNG Galaxy F05 (Twilight Blue, 64 GB)" displayed in the cart..passed
+]]></system-out>
+</testcase>
+</testsuite>

@@ -1,0 +1,40 @@
+15:53:50:933 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - user searches for the item in the search bar
+15:54:03:541 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully searched the product and retrieved the results
+15:54:03:566 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has to select the product from the item results
+15:54:03:919 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully selected the particular product
+15:54:03:926 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has switched the window for the Product details page
+15:54:13:982 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully switched the window
+15:54:14:004 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has extracting the product name from the page
+15:54:14:560 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully clicked on Add to cart button
+15:54:14:586 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has landed into the Cart Page
+15:54:16:198 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully verify the product in the cart which matches with the product which we have selected
+15:54:22:198 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - user searches for the item in the search bar
+15:54:35:089 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully searched the product and retrieved the results
+15:54:35:091 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has to select the product from the item results
+15:54:35:419 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully selected the particular product
+15:54:35:422 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has switched the window for the Product details page
+15:54:45:510 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully switched the window
+15:54:45:513 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has extracting the product name from the page
+15:54:46:084 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully clicked on Add to cart button
+15:54:46:086 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has landed into the Cart Page
+15:54:47:132 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully verify the product in the cart which matches with the product which we have selected
+16:31:39:254 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - user searches for the item in the search bar
+16:31:45:743 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully searched the product and retrieved the results
+16:31:45:748 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has to select the product from the item results
+16:31:46:175 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully selected the particular product
+16:31:46:181 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has switched the window for the Product details page
+16:31:52:539 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully switched the window
+16:31:52:544 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has extracting the product name from the page
+16:31:53:153 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully clicked on Add to cart button
+16:31:53:166 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has landed into the Cart Page
+16:31:54:769 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully verify the product in the cart which matches with the product which we have selected
+16:32:01:397 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - user searches for the item in the search bar
+16:32:14:011 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully searched the product and retrieved the results
+16:32:14:013 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has to select the product from the item results
+16:32:14:295 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully selected the particular product
+16:32:14:297 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has switched the window for the Product details page
+16:32:24:459 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully switched the window
+16:32:24:460 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has extracting the product name from the page
+16:32:25:012 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully clicked on Add to cart button
+16:32:25:014 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User has landed into the Cart Page
+16:32:26:590 [main] INFO  com.Flipkart.StepDefinitions.SearchAndCartStepDefinitions - User successfully verify the product in the cart which matches with the product which we have selected
